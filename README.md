@@ -2,6 +2,7 @@
 Implementation of the core training loop of word2vec in pure NumPy (skip-gram + negative sampling).
 
 Text dataset:
+```text
 The king and the queen ruled the kingdom with wisdom and grace.
 The prince and the princess lived in the royal palace.
 The knight served the king and protected the kingdom.
@@ -12,8 +13,10 @@ The queen wore a golden crown and a beautiful gown.
 The knight fought the dragon to protect the princess.
 The wizard and the knight were friends in the royal court.
 The prince wanted to become a brave knight someday.
+```
 
 Example output:
+```text
 Vocab size : 47
 Pairs/epoch: 390
 Embed dim  : 30
@@ -37,3 +40,4 @@ Nearest neighbours
   dragon     → princess(0.81), from(0.80), royal(0.77), near(0.77)
   queen      → protected(0.85), rode(0.85), with(0.80), golden(0.79)
   wizard     → cast(0.85), with(0.82), spells(0.78), protected(0.76)
+```
